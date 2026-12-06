@@ -7,13 +7,13 @@ A lightweight Python package containing all lab experiments organized by **exper
 Once uploaded to your GitHub repository (e.g., `https://github.com/<your-username>/numpi`), anyone can install it directly over the internet using `pip`:
 
 ```bash
-pip install git+https://github.com/<your-username>/numpi.git
+pip install git+https://github.com/ssaifus/numpi.git
 ```
 
 Or inside a Jupyter Notebook cell:
 
 ```python
-!pip install -q git+https://github.com/<your-username>/numpi.git
+!pip install -q git+https://github.com/ssaifus/numpi.git
 ```
 
 ## Usage
